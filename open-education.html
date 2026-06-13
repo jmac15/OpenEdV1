@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Education — CC BY-NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="open-education.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <button class="site-logo" onclick="showHome()" aria-label="Go to home page">Open<span>Ed</span></button>
+  <button class="back-btn" id="back-btn" onclick="showHome()" aria-label="Back to all posts">
+    ← All posts
+  </button>
+</header>
+
+<!-- HOME VIEW -->
+<div id="home-view">
+  <section id="hero" aria-label="Site introduction">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-image-strip" aria-hidden="true">
+      <div style="background-image:url('https://johnmac.me/opened/files/2019/06/blackboard-business-chalkboard-355988-980x652.jpg')"></div>
+      <div style="background-image:url('https://johnmac.me/opened/files/2019/06/discussion-2822066_1280-980x667.jpg')"></div>
+      <div style="background-image:url('https://johnmac.me/opened/files/2019/06/teach-1820041_1280-980x653.jpg')"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">CC BY-NC · Open Educational Resources</span>
+      <h1 class="hero-title">Open<br><em>Education</em></h1>
+      <p class="hero-sub">Exploring open educational practices — from shared resources and open pedagogies to the communities, technologies, and scholarship that make knowledge freely available.</p>
+      <button class="hero-cta" onclick="document.getElementById('posts-view').scrollIntoView({behavior:'smooth'})">
+        Explore the collection
+      </button>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <main id="posts-view" id="main-content">
+    <p class="section-label">All posts</p>
+    <div class="posts-grid" role="list">
+    </div>
+  </main>
+</div>
+
+<!-- ARTICLE VIEW -->
+<div id="article-view" role="main" aria-live="polite"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Open<span>Ed</span></div>
+  <div class="footer-cc">
+    <a href="http://creativecommons.org/licenses/by-nc/3.0/" target="_blank" rel="noopener">
+      <img src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" alt="Creative Commons Attribution-NonCommercial 3.0 Unported License">
+    </a>
+  </div>
+  <p class="footer-text">
+    This work is based on <a href="https://oersynth.pbworks.com/w/page/51668352/OpenPracticesBriefing" target="_blank" rel="noopener">Open Practices Briefing</a> licensed under a <a href="http://creativecommons.org/licenses/by-nc/3.0/" target="_blank" rel="noopener">Creative Commons Attribution-NonCommercial 3.0 Unported License</a>.<br>
+    Beetham, H., Falconer, I., McGill, L. and Littlejohn, A. <a href="https://oersynth.pbworks.com/w/page/51668352/OpenPracticesBriefing" target="_blank" rel="noopener">Open practices: briefing paper</a>. JISC, 2012.
+  </p>
+</footer>
+
+<script src="open-education.js"></script>
+</body>
+</html>
